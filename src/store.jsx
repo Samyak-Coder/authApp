@@ -15,7 +15,7 @@ export  async function getUser() {
     } else{
         return null;
     }
-}`q`
+}
 
 export async function deleteUser() {
     try{
